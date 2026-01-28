@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KanMind - Dashboard</title>
+
+    <link rel="stylesheet" href="../../shared/css/variables.css">
+    <link rel="stylesheet" href="../../shared/css/standard.css">
+    <link rel="stylesheet" href="../../shared/css/fonts.css">
+    <link rel="stylesheet" href="../../shared/css/assets.css">
+    <link rel="stylesheet" href="../../shared/css/header_footer.css">
+
+    <script src="../../shared/js/ui_helper.js"></script>
+    <script src="../../shared/js/api.js"></script>
+    <script src="../../shared/js/header.js"></script>
+
+    <script>
+        function checkNav(){
+            if(getAuthUserId() == null) document.querySelector("nav").remove();
+        };
+    </script>
+</head>
+
+<body onload="setHeader();checkNav()">
+    <header onclick="redirectToDashboard()" class="main_header w_full">
+        <img src="../../assets/icons/logo_icon.svg" alt="" srcset="">
+        <div id="head_content_right" class="d_flex_cc_gm head_content_right"></div>
+    </header>
+    <main class="w_full d_flex_ss_gl font_white_color">
+
+        <nav class="font_sec_color w_full">
+            <a class="link_secondary" href="../dashboard/">Dashboard</a>
+            /
+            <a class="link_secondary" href="./index.html">Privacy Policy</a>
+        </nav>
+
+        <h1 class="font_prime_color">Privacy Policy</h1>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h2>1. Data Protection at a Glance</h2>
+            <h3>General Information</h3>
+            <p>
+                The following information provides a simple overview of what happens to your personal data when you visit this website. 
+                Personal data is any data that can be used to identify you personally.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Data Collection on this Website</h3>
+            <h4>Who is responsible for data collection on this website?</h4>
+            <p>
+                Data processing on this website is carried out by the website operator. You can find the operator's contact details in the imprint of this website.
+            </p>
+            <h4>How do we collect your data?</h4>
+            <p>
+                Your data is collected when you provide it to us. This may be data that you enter in a contact form or when registering for an account.
+            </p>
+            <p>
+                Other data is collected automatically or with your consent when you visit the website by our IT systems. 
+                This is mainly technical data (e.g., internet browser, operating system, or time of page view). 
+                This data is collected automatically as soon as you enter this website.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>What do we use your data for?</h3>
+            <p>
+                Some of the data is collected to ensure the error-free provision of the website. 
+                Other data may be used to analyze your user behavior.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>What rights do you have regarding your data?</h3>
+            <p>
+                You have the right to receive information about the origin, recipient, and purpose of your stored personal data free of charge at any time. 
+                You also have the right to request the correction or deletion of this data. 
+                If you have given your consent to data processing, you can revoke this consent at any time for the future. 
+                You also have the right to request the restriction of the processing of your personal data under certain circumstances.
+            </p>
+            <p>
+                You also have the right to lodge a complaint with the competent supervisory authority.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h2>2. Hosting</h2>
+            <p>
+                This website is hosted externally. The personal data collected on this website is stored on the servers of the host(s). 
+                This may include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses, and other data generated via a website.
+            </p>
+            <p>
+                External hosting is carried out for the purpose of fulfilling contracts with our potential and existing customers (Art. 6 para. 1 lit. b GDPR) 
+                and in the interest of secure, fast, and efficient provision of our online offer by a professional provider (Art. 6 para. 1 lit. f GDPR).
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h2>3. General Information and Mandatory Information</h2>
+            <h3>Data Protection</h3>
+            <p>
+                The operators of these pages take the protection of your personal data very seriously. 
+                We treat your personal data confidentially and in accordance with the statutory data protection regulations and this privacy policy.
+            </p>
+            <p>
+                When you use this website, various personal data is collected. Personal data is data with which you can be personally identified. 
+                This privacy policy explains what data we collect and what we use it for. It also explains how and for what purpose this is done.
+            </p>
+            <p>
+                We would like to point out that data transmission over the Internet (e.g., when communicating by email) may have security gaps. 
+                Complete protection of data against access by third parties is not possible.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Responsible Party</h3>
+            <p>
+                The responsible party for data processing on this website is:
+            </p>
+            <address>
+                <p><strong>Eugen Birich</strong></p>
+                <p>Mittlauer Weg 36</p>
+                <p>63571 Gelnhausen</p>
+                <p>Phone: <a class="link_secondary" href="tel:+491751032571">+49 175 1032571</a></p>
+                <p>Email: <a class="link_secondary" href="mailto:info@birich.it">info@birich.it</a></p>
+            </address>
+            <p>
+                The responsible party is the natural or legal person who, alone or jointly with others, decides on the purposes and means of processing personal data (e.g., names, email addresses, etc.).
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Storage Duration</h3>
+            <p>
+                Unless a more specific storage period has been specified within this privacy policy, your personal data will remain with us until the purpose for data processing no longer applies. 
+                If you assert a legitimate request for deletion or revoke consent to data processing, your data will be deleted unless we have other legally permissible reasons for storing your personal data; 
+                in the latter case, the data will be deleted after these reasons cease to apply.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Revocation of Your Consent to Data Processing</h3>
+            <p>
+                Many data processing operations are only possible with your express consent. You can revoke consent you have already given at any time. 
+                The legality of the data processing carried out until the revocation remains unaffected by the revocation.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Right to Data Portability</h3>
+            <p>
+                You have the right to have data that we process automatically on the basis of your consent or in fulfillment of a contract handed over to you or to a third party in a common, machine-readable format. 
+                If you request the direct transfer of the data to another responsible party, this will only be done to the extent that it is technically feasible.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Right to Information, Correction, and Deletion</h3>
+            <p>
+                Within the framework of the applicable legal provisions, you have the right at any time to free information about your stored personal data, its origin and recipient, and the purpose of data processing and, 
+                if necessary, a right to correction or deletion of this data. For this purpose, as well as for further questions on the subject of personal data, you can contact us at any time.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Right to Restriction of Processing</h3>
+            <p>
+                You have the right to request the restriction of the processing of your personal data. For this purpose, you can contact us at any time. 
+                The right to restriction of processing exists in the following cases:
+            </p>
+            <ul>
+                <li>If you dispute the accuracy of your personal data stored by us, we usually need time to verify this. For the duration of the verification, you have the right to request the restriction of the processing of your personal data.</li>
+                <li>If the processing of your personal data was/is unlawful, you can request the restriction of data processing instead of deletion.</li>
+                <li>If we no longer need your personal data, but you need it to exercise, defend, or assert legal claims, you have the right to request restriction of the processing of your personal data instead of deletion.</li>
+                <li>If you have lodged an objection pursuant to Art. 21 para. 1 GDPR, a balance must be struck between your interests and ours. As long as it has not yet been determined whose interests prevail, you have the right to request the restriction of the processing of your personal data.</li>
+            </ul>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h2>4. Data Collection on this Website</h2>
+            <h3>Server Log Files</h3>
+            <p>
+                The provider of the pages automatically collects and stores information in so-called server log files, which your browser automatically transmits to us. These are:
+            </p>
+            <ul>
+                <li>Browser type and browser version</li>
+                <li>Operating system used</li>
+                <li>Referrer URL</li>
+                <li>Host name of the accessing computer</li>
+                <li>Time of the server request</li>
+                <li>IP address</li>
+            </ul>
+            <p>
+                This data is not merged with other data sources.
+            </p>
+            <p>
+                This data is collected on the basis of Art. 6 para. 1 lit. f GDPR. The website operator has a legitimate interest in the technically error-free presentation and optimization of its website - for this purpose, server log files must be recorded.
+            </p>
+        </section>
+
+        <section class="d_flex_ss_gm f_d_c">
+            <h3>Registration on this Website</h3>
+            <p>
+                You can register on this website to use additional functions. We only use the data entered for this purpose for the use of the respective offer or service for which you have registered. 
+                The mandatory information requested during registration must be provided in full. Otherwise, we will reject the registration.
+            </p>
+            <p>
+                For important changes, such as to the scope of the offer or for technically necessary changes, we use the email address provided during registration to inform you in this way.
+            </p>
+            <p>
+                The processing of the data entered during registration is based on your consent (Art. 6 para. 1 lit. a GDPR). You can revoke consent you have already given at any time. 
+                An informal notification by email is sufficient for the revocation. The legality of the data processing already carried out remains unaffected by the revocation.
+            </p>
+            <p>
+                The data collected during registration is stored by us as long as you are registered on this website and is then deleted. Legal retention periods remain unaffected.
+            </p>
+        </section>
+    </main>
+    <footer class="main_footer  w_full">
+        <nav class="d_flex_cs_gl">
+            <a href="../imprint/index.html" class="link">Imprint</a>
+        </nav>
+        <p style="margin-top: 1rem; font-size: 0.875rem; opacity: 0.7;">Developed as part of the Developer Akademie GmbH advanced training program.</p>
+    </footer>
+</body>
+
+</html>
